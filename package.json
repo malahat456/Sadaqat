@@ -1,0 +1,31 @@
+{
+  "name": "my-verifyme-app",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --turbo",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "deepfake:dev": "cd deepfake_detector && python manage.py runserver 8001"
+  },
+  "dependencies": {
+    "@heroicons/react": "^2.2.0",
+    "axios": "^1.13.2",
+    "bcryptjs": "^3.0.2",
+    "framer-motion": "^12.23.12",
+    "lucide-react": "^0.540.0",
+    "mongodb": "^6.21.0",
+    "next": "15.4.6",
+    "nodemailer": "^7.0.5",
+    "react": "19.1.0",
+    "react-dom": "19.1.0"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "^3",
+    "@tailwindcss/postcss": "^4",
+    "eslint": "^9",
+    "eslint-config-next": "15.4.6",
+    "tailwindcss": "^4"
+  }
+}
