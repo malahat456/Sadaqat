@@ -17,7 +17,7 @@ This repo includes:
 ## 1) Clone and install
 
 ```bash
-git clone https://github.com/mughalbilal08/sadaqat.git
+git clone https://github.com/malahat456/sadaqat.git
 cd sadaqat
 npm install
 ```
